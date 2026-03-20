@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Service Provider Marketplace</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet" /> 
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="bg-orange-50 text-slate-800 min-h-screen">
+
+    <header>
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-teal-600 text-white grid place-content-center font-bold">LS</div>
+                <div>
+                    <p class="font-display text-xl leading-none">Local Services</p>
+                    <p class="text-xs text-slate-600">Trusted services in your neighborhood</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <button
+                    class="px-4 py-2 rounded-full text-sm font-medium border border-teal-600 text-teal-700 hover:bg-teal-50">Login</button>
+                <button
+                    class="px-4 py-2 rounded-full text-sm font-medium bg-teal-600 text-white hover:bg-teal-700">Register</button>
+            </div>
+        </nav>
+
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-10 pt-4 grid lg:grid-cols-2 gap-8 items-center">
+            <div>
+                <p
+                    class="inline-flex items-center gap-2 rounded-full bg-white/80 px-4 py-2 text-sm text-teal-700 border border-teal-100 shadow-sm">
+                    Local Marketplace • Safe Booking • Instant Chat</p>
+                <h1 class="mt-5 text-4xl sm:text-5xl font-display leading-tight text-slate-900">Book top local service
+                    providers in just one click</h1>
+                <p class="mt-4 text-lg text-slate-600">Find electricians, plumbers, painters, cleaners, and more by
+                    location and ratings.</p>
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <button
+                        class="px-5 py-3 rounded-2xl bg-rose-500 text-white font-semibold shadow-2xl hover:brightness-95">Find
+                        Services</button>
+                    <button
+                        class="px-5 py-3 rounded-2xl border border-slate-300 bg-white font-semibold hover:bg-slate-50">Become
+                        a Provider</button>
+                </div>
+            </div>
+            <div class="relative h-[370px] sm:h-[420px]">
+                <div class="hero-blob absolute inset-0 rounded-[2rem]"></div>
+                <div class="absolute top-6 right-6 bg-white rounded-2xl p-4 shadow-2xl w-48">
+                    <p class="text-sm text-slate-500">Today's Bookings</p>
+                    <p class="mt-1 text-2xl font-display text-teal-700">128+</p>
+                </div>
+                <div class="absolute bottom-8 left-6 bg-white rounded-2xl p-4 shadow-2xl w-52">
+                    <p class="text-sm text-slate-500">Average Rating</p>
+                    <p class="mt-1 text-2xl font-display text-rose-500">4.8 / 5</p>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 space-y-12">
+        <section class="glass rounded-3xl p-5 sm:p-7">
+            <h2 class="text-2xl font-display text-slate-900">Search and Filtering</h2>
+            <p class="mt-1 text-slate-600">Quickly find providers by area and service type</p>
+            <div class="mt-5 grid md:grid-cols-4 gap-3">
+                <input type="text" placeholder="Type name or keyword"
+                    class="md:col-span-2 rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-teal-500" />
+                <select
+                    class="rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                    <option value="all">All Areas</option>
+                    <option value="Dhanmondi">Dhanmondi</option>
+                    <option value="Mirpur">Mirpur</option>
+                    <option value="Uttara">Uttara</option>
+                    <option value="Bashundhara">Bashundhara</option>
+                </select>
+                <select
+                    class="rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                    <option value="all">All Services</option>
+                    <option value="Electrician">Electrician</option>
+                    <option value="Plumber">Plumber</option>
+                    <option value="Painter">Painter</option>
+                    <option value="Cleaner">Cleaner</option>
+                </select>
+            </div>
+        </section>
+
+        <section>
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="text-2xl font-display text-slate-900">Provider List</h2>
+                <p class="text-sm text-slate-600">6 providers available</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <article class="provider-card bg-white rounded-2xl p-4 shadow-sm border border-slate-200">
+                    <div class="flex items-start justify-between gap-3">
+                        <div>
+                            <h4 class="text-lg font-semibold text-slate-900">Md. Rahim</h4>
+                            <p class="text-sm text-slate-600">Electrician</p>
+                        </div>
+                        <span class="text-xs px-3 py-1 rounded-full bg-teal-50 text-teal-700">Dhanmondi</span>
+                    </div>
+                    <div class="mt-3 flex items-center justify-between text-sm">
+                        <p class="text-rose-500 font-semibold">★ 4.9</p>
+                        <button class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs">Chat Now</button>
+                    </div>
+                </article>
+                <article class="provider-card bg-white rounded-2xl p-4 shadow-sm border border-slate-200">
+                    <div class="flex items-start justify-between gap-3">
+                        <div>
+                            <h4 class="text-lg font-semibold text-slate-900">Sabbir Hossain</h4>
+                            <p class="text-sm text-slate-600">Plumber</p>
+                        </div>
+                        <span class="text-xs px-3 py-1 rounded-full bg-teal-50 text-teal-700">Mirpur</span>
+                    </div>
+                    <div class="mt-3 flex items-center justify-between text-sm">
+                        <p class="text-rose-500 font-semibold">★ 4.7</p>
+                        <button class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs">Chat Now</button>
+                    </div>
+                </article>
+                <article class="provider-card bg-white rounded-2xl p-4 shadow-sm border border-slate-200">
+                    <div class="flex items-start justify-between gap-3">
+                        <div>
+                            <h4 class="text-lg font-semibold text-slate-900">Nazmul Karim</h4>
+                            <p class="text-sm text-slate-600">Painter</p>
+                        </div>
+                        <span class="text-xs px-3 py-1 rounded-full bg-teal-50 text-teal-700">Uttara</span>
+                    </div>
+                    <div class="mt-3 flex items-center justify-between text-sm">
+                        <p class="text-rose-500 font-semibold">★ 4.6</p>
+                        <button class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs">Chat Now</button>
+                    </div>
+                </article>
+                <article class="provider-card bg-white rounded-2xl p-4 shadow-sm border border-slate-200">
+                    <div class="flex items-start justify-between gap-3">
+                        <div>
+                            <h4 class="text-lg font-semibold text-slate-900">Fatema Akter</h4>
+                            <p class="text-sm text-slate-600">Cleaner</p>
+                        </div>
+                        <span class="text-xs px-3 py-1 rounded-full bg-teal-50 text-teal-700">Bashundhara</span>
+                    </div>
+                    <div class="mt-3 flex items-center justify-between text-sm">
+                        <p class="text-rose-500 font-semibold">★ 4.8</p>
+                        <button class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs">Chat Now</button>
+                    </div>
+                </article>
+                <article class="provider-card bg-white rounded-2xl p-4 shadow-sm border border-slate-200">
+                    <div class="flex items-start justify-between gap-3">
+                        <div>
+                            <h4 class="text-lg font-semibold text-slate-900">Arif Hasan</h4>
+                            <p class="text-sm text-slate-600">Electrician</p>
+                        </div>
+                        <span class="text-xs px-3 py-1 rounded-full bg-teal-50 text-teal-700">Uttara</span>
+                    </div>
+                    <div class="mt-3 flex items-center justify-between text-sm">
+                        <p class="text-rose-500 font-semibold">★ 4.5</p>
+                        <button class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs">Chat Now</button>
+                    </div>
+                </article>
+                <article class="provider-card bg-white rounded-2xl p-4 shadow-sm border border-slate-200">
+                    <div class="flex items-start justify-between gap-3">
+                        <div>
+                            <h4 class="text-lg font-semibold text-slate-900">Shila Sultana</h4>
+                            <p class="text-sm text-slate-600">Plumber</p>
+                        </div>
+                        <span class="text-xs px-3 py-1 rounded-full bg-teal-50 text-teal-700">Dhanmondi</span>
+                    </div>
+                    <div class="mt-3 flex items-center justify-between text-sm">
+                        <p class="text-rose-500 font-semibold">★ 4.4</p>
+                        <button class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs">Chat Now</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="grid lg:grid-cols-2 gap-6">
+            <div class="glass rounded-3xl p-6">
+                <h3 class="text-xl font-display text-slate-900">Booking System</h3>
+                <p class="text-slate-600 mt-1">Select a provider and book by your preferred date and time</p>
+                <form id="bookingForm" class="mt-5 space-y-3">
+                    <select required
+                        class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <option value="">Select a provider</option>
+                        <option>Md. Rahim - Electrician (Dhanmondi)</option>
+                        <option>Sabbir Hossain - Plumber (Mirpur)</option>
+                        <option>Nazmul Karim - Painter (Uttara)</option>
+                        <option>Fatema Akter - Cleaner (Bashundhara)</option>
+                        <option>Arif Hasan - Electrician (Uttara)</option>
+                        <option>Shila Sultana - Plumber (Dhanmondi)</option>
+                    </select>
+                    <input type="date" required
+                        class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-teal-500" />
+                    <input type="time" required
+                        class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-teal-500" />
+                    <button
+                        class="w-full py-3 rounded-xl bg-teal-600 text-white font-semibold hover:bg-teal-700">Confirm
+                        Booking</button>
+                </form>
+                <ul class="mt-5 space-y-2">
+                    <li class="text-sm text-slate-600">No bookings yet.</li>
+                </ul>
+            </div>
+
+            <div class="glass rounded-3xl p-6">
+                <h3 class="text-xl font-display text-slate-900">Review and Rating</h3>
+                <p class="text-slate-600 mt-1">Share your feedback after service completion</p>
+                <form id="reviewForm" class="mt-5 space-y-3">
+                    <select required
+                        class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <option value="">Select a provider</option>
+                        <option>Md. Rahim - Electrician</option>
+                        <option>Sabbir Hossain - Plumber</option>
+                        <option>Nazmul Karim - Painter</option>
+                        <option>Fatema Akter - Cleaner</option>
+                        <option>Arif Hasan - Electrician</option>
+                        <option>Shila Sultana - Plumber</option>
+                    </select>
+                    <select required
+                        class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <option value="">Choose a rating</option>
+                        <option value="5">5 - Excellent</option>
+                        <option value="4">4 - Good</option>
+                        <option value="3">3 - Average</option>
+                        <option value="2">2 - Poor</option>
+                        <option value="1">1 - Very Poor</option>
+                    </select>
+                    <textarea required rows="3" placeholder="Write your review"
+                        class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
+                    <button
+                        class="w-full py-3 rounded-xl bg-rose-500 text-white font-semibold hover:brightness-95">Submit
+                        Review</button>
+                </form>
+                <div class="mt-5 space-y-2">
+                    <p class="text-sm text-slate-600">No reviews submitted yet.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="glass rounded-3xl p-6">
+            <div class="flex items-center justify-between gap-3">
+                <h3 class="text-xl font-display text-slate-900">Real-Time Chat (Demo)</h3>
+            </div>
+            <div class="mt-4 border border-slate-200 rounded-2xl bg-white">
+                <div class="h-56 overflow-y-auto p-4 space-y-3">
+                    <div class="chat-bubble chat-provider">Hi! Which service are you looking for?</div>
+                    <div class="chat-bubble chat-user">I need an electrician for tomorrow morning.</div>
+                    <div class="chat-bubble chat-provider">Great, I am available at 10:00 AM.</div>
+                </div>
+                <form class="border-t border-slate-200 p-3 flex gap-2">
+                    <input type="text" placeholder="Type your message..."
+                        class="flex-1 rounded-xl border border-slate-300 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-teal-500" />
+                    <button class="px-5 rounded-xl bg-teal-600 text-white font-medium hover:bg-teal-700">Send</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="relative z-10 border-t border-slate-200/80 py-8 text-center text-sm text-slate-600">
+        <p>Final Assignment Demo • Local Service Provider Marketplace</p>
+    </footer>
+
+</body>
+
+</html>
